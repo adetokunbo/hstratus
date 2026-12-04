@@ -2,6 +2,10 @@
 
 `icloud-auth` uses [PVP Versioning][1].
 
+## 0.2.0.4 -- 2026-12-04
+
+* Relax the upper bound on the `containers` dependency
+
 ## 0.2.0.3 -- 2026-10-23
 
 * Relex upper bound on the time dependency

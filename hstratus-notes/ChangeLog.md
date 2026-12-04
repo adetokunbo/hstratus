@@ -2,6 +2,10 @@
 
 `icloud-notes` uses [PVP Versioning][1].
 
+## 0.1.2.0 -- 2026-12-04
+
+* Relax the upper bound on the `containers` dependency
+
 ## 0.1.0.4 -- 2026-10-23
 
 * Relax the upper bound on the `time` dependency
